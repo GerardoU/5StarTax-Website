@@ -3,136 +3,235 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>5 Star Income Tax Services</title>
+    <title>5 Star Income Tax Services | Modesto, CA</title>
+    <meta name="description" content="5 Star Income Tax Services in Modesto, CA. Family-owned with 42+ years of experience in individual tax preparation, small business taxes, payroll, and ITIN processing.">
     <link rel="icon" type="image/png" href="5StarLogo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body id="home">
     <header>
         <div class="top-bar">
             <div class="container">
-                <a href="tel:2095799440" class="phone-link">📞 (209) 579-9440</a>
-                <span>📍 719 5th St #5, Modesto, CA</span>
+                <div class="top-contacts">
+                    <a href="tel:2095799440" class="top-link phone-link" data-i18n="topBar.phone">📞 (209) 579-9440</a>
+                    <span class="top-item address-item" data-i18n="topBar.address">📍 719 5th St #5, Modesto, CA</span>
+                    <a href="mailto:5Startaxservices209@gmail.com" class="top-link email-link" data-i18n="topBar.email">✉️ 5Startaxservices209@gmail.com</a>
+                </div>
+                <div class="top-utility">
+                    <div class="lang-toggle-wrapper">
+                        <button id="langToggleBtn" class="lang-toggle-btn" type="button" aria-label="Switch Language / Cambiar Idioma">
+                            <span class="lang-icon">🌐</span>
+                            <span class="lang-text" id="langToggleText">Español</span>
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
         <nav>
             <div class="logo">
-                <a href="#home">
+                <a href="#home" aria-label="5 Star Income Tax Services Home">
                     <img src="5StarLogo.png" alt="5 Star Income Tax Services" class="header-logo">
                 </a>
             </div>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#reviews">Reviews</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav.home">Home</a></li>
+                <li><a href="#services" data-i18n="nav.services">Specialties</a></li>
+                <li><a href="#about" data-i18n="nav.about">About Us</a></li>
+                <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
+        <!-- Hero Section -->
         <section id="hero">
-            <h1>Expert Tax & Income Solutions</h1>
-            <p>Providing precision and maximum returns for over four decades.</p>
-            <div class="hero-buttons">
-                <a href="#contact" class="button">Book an Appointment</a>
-                <a href="tel:2095799440" class="button button-outline">Call Now</a>
-            </div>
-        </section>
-
-        <section id="services">
-            <h2>Our Expertise</h2>
-            <div class="service-grid single-service">
-                <div class="service-item">
-                    <h3>Tax Preparation</h3>
-                    <p>Accurate and timely filing for individuals and businesses. We specialize in complex returns and ensuring every deduction is accounted for.</p>
+            <div class="hero-content">
+                <div class="hero-badge" data-i18n="hero.badge">Family-Owned & Operated Since 1984</div>
+                <h1 data-i18n="hero.title">Expert Tax & Income Solutions</h1>
+                <p data-i18n="hero.subtitle">Providing precision, maximum returns, and trusted family service for over 42 years.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="button" data-i18n="hero.bookBtn">Book an Appointment</a>
+                    <a href="tel:2095799440" class="button button-outline" data-i18n="hero.callBtn">Call Now</a>
                 </div>
             </div>
         </section>
 
+        <!-- Specialties & Services Section -->
+        <section id="services">
+            <div class="section-header">
+                <h2 data-i18n="services.heading">Our Specialties & Services</h2>
+                <p class="section-subtitle" data-i18n="services.subtitle">Comprehensive financial and tax solutions tailored for individuals, families, and small business owners.</p>
+            </div>
+            <div class="service-grid">
+                <!-- Specialty 1: Individual Tax -->
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3 data-i18n="services.individualTitle">Individual Tax Preparation</h3>
+                    <p data-i18n="services.individualDesc">Over 42 years of experience maximizing individual tax refunds, accurate filing, and thorough deduction tracking for individuals and families.</p>
+                </div>
+                <!-- Specialty 2: Small Business & Payroll -->
+                <div class="service-card featured-service">
+                    <div class="service-badge" data-i18n="services.featuredBadge">Specialized Service</div>
+                    <div class="service-icon">💼</div>
+                    <h3 data-i18n="services.businessTitle">Small Business Tax & Payroll</h3>
+                    <p data-i18n="services.businessDesc">Tailored business tax filing, accounting support, and streamlined payroll management services designed to help small businesses thrive.</p>
+                </div>
+                <!-- Specialty 3: ITIN Processing -->
+                <div class="service-card">
+                    <div class="service-icon">🆔</div>
+                    <h3 data-i18n="services.itinTitle">ITIN Application & Processing</h3>
+                    <p data-i18n="services.itinDesc">Proudly serving our community with official ITIN (Individual Taxpayer Identification Number) application assistance, document verification, and renewals.</p>
+                </div>
+                <!-- Specialty 4: Year-Round Advisory -->
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3 data-i18n="services.consultingTitle">Year-Round Tax Advisory</h3>
+                    <p data-i18n="services.consultingDesc">Proactive financial guidance, IRS or state notice assistance, and expert tax representation whenever you need support.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about">
+            <div class="about-container">
+                <div class="about-text-content">
+                    <div class="about-badge" data-i18n="about.badge">Family Owned & Operated</div>
+                    <h2 data-i18n="about.heading">Over 42 Years of Family-Owned Excellence</h2>
+                    
+                    <p class="about-lead" data-i18n="about.p1">
+                        At 5 Star Income Tax Services, we are a family-owned and operated firm with over 42 years of specialized experience in individual tax preparation. Built on trust, integrity, and personal client care, we have served generations of families in Modesto and surrounding communities.
+                    </p>
+                    <p data-i18n="about.p2">
+                        We offer dedicated small business tax solutions and full-service payroll management, making sure your business stays compliant while maximizing your savings.
+                    </p>
+
+                    <!-- Explicit Affiliation Clarification Box -->
+                    <div class="disclaimer-callout">
+                        <div class="disclaimer-header">
+                            <span class="disclaimer-icon">⚠️</span>
+                            <strong data-i18n="about.disclaimerTitle">Independent Notice & Clarification:</strong>
+                        </div>
+                        <p data-i18n="about.disclaimerText">
+                            5 Star Income Tax Services is family-owned and operated. We are <strong>not affiliated</strong> with any other tax firm in Modesto or any other city sharing a similar name.
+                        </p>
+                    </div>
+
+                    <div class="about-features-grid">
+                        <div class="feature-item">
+                            <span class="feature-icon">✔️</span>
+                            <span data-i18n="about.feature1">42+ Years Individual Tax Expertise</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✔️</span>
+                            <span data-i18n="about.feature2">Family Owned & Operated</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✔️</span>
+                            <span data-i18n="about.feature3">Small Business & Payroll Specialists</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✔️</span>
+                            <span data-i18n="about.feature4">Community ITIN Processing Services</span>
+                        </div>
+                    </div>
+                </div>
+
+                    <!-- Note for Developer / Client:
+                    To display the image, add the img element here or update CSS background: -->
+                <div class="about-image-wrapper">
+                    <div class="image-placeholder-container" id="featuredImageContainer">
+                    <img src="Images/5star.png" alt="5 Star Income Tax Services Team" class="featured-img">
+
+                </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
         <section id="reviews">
-            <h2>Client Feedback</h2>
-            <div class="rating-summary">
-                <span class="stars">★★★★★</span>
-                <span class="rating-text">4.9 / 5.0 (190+ Google Reviews)</span>
+            <div class="section-header">
+                <h2 data-i18n="reviews.heading">Client Feedback</h2>
+                <div class="rating-summary">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-text" data-i18n="reviews.subtitle">4.9 / 5.0 (190+ Google Reviews)</span>
+                </div>
             </div>
             <div class="reviews-grid">
                 <div class="review-card">
-                    <p>"Amazing customer service and attention to detail. They made my taxes so easy!"</p>
-                    <span class="author">- Satisfied Client</span>
+                    <p data-i18n="reviews.review1">"Amazing customer service and attention to detail. They have handled our family's taxes for years and make everything so easy!"</p>
+                    <span class="author" data-i18n="reviews.author1">- Satisfied Client</span>
                 </div>
                 <div class="review-card">
-                    <p>"Professionalism at its best. Been coming here for years and won't go anywhere else."</p>
-                    <span class="author">- Local Business Owner</span>
+                    <p data-i18n="reviews.review2">"Professionalism at its best. Their small business tax and payroll guidance has been invaluable for my business."</p>
+                    <span class="author" data-i18n="reviews.author2">- Local Business Owner</span>
+                </div>
+                <div class="review-card">
+                    <p data-i18n="reviews.review3">"Extremely knowledgeable and trustworthy. They helped us with our ITIN application smoothly."</p>
+                    <span class="author" data-i18n="reviews.author3">- Modesto Resident</span>
                 </div>
             </div>
         </section>
 
-        <section id="about">
-            <h2>40+ Years of Excellence</h2>
-            <p>At 5 Star Income Tax Services, we are dedicated to providing top-tier financial expertise with a personal touch. With over 40 years of experience, our team ensures your financial well-being is always our top priority. We believe in clear communication and building lasting relationships with our clients.</p>
-        </section>
-
+        <!-- Contact Section -->
         <section id="contact">
             <div class="contact-container">
                 <div class="contact-info">
-                    <h2>Visit Us</h2>
-                    <p><strong>Address:</strong><br>719 5th St #5<br>Modesto, CA 95351</p>
-                    <p><strong>Off Tax Season Hours (by appointment only) Call office Mon-Fri: 11:00 AM – 2:00 PM to schedule an appointment</p>
-                    <p><strong>Phone:</strong><br><a href="tel:2095799440" class="contact-link">(209) 579-9440</a></p>
-                    <a href="https://www.google.com/maps/dir//719+5th+St+%235,+Modesto,+CA+95351/" target="_blank" class="button">Get Directions</a>
+                    <h2 data-i18n="contact.heading">Visit Us & Contact</h2>
+                    
+                    <div class="info-block">
+                        <h3 data-i18n="contact.addressTitle">Address</h3>
+                        <p data-i18n="contact.addressText">719 5th St #5<br>Modesto, CA 95351</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3 data-i18n="contact.hoursTitle">Off Tax Season Hours</h3>
+                        <p data-i18n="contact.hoursText">(By appointment only)<br>Call office Mon-Fri: 11:00 AM – 2:00 PM to schedule an appointment</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3 data-i18n="contact.phoneTitle">Phone</h3>
+                        <p><a href="tel:2095799440" class="contact-link">(209) 579-9440</a></p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3 data-i18n="contact.emailTitle">Email</h3>
+                        <p><a href="mailto:5Startaxservices209@gmail.com" class="contact-link email-contact-link">5Startaxservices209@gmail.com</a></p>
+                    </div>
+
+                    <a href="https://www.google.com/maps/dir//719+5th+St+%235,+Modesto,+CA+95351/" target="_blank" rel="noopener noreferrer" class="button" data-i18n="contact.directionsBtn">Get Directions</a>
                 </div>
+
                 <div class="contact-form-wrapper">
-                    <h2>Send a Message</h2>
+                    <h2 data-i18n="contact.formHeading">Send a Message</h2>
                     <form id="contactForm">
-  			<input type="text" id="name" name="name" placeholder="Full Name" required />
-  			<input type="email" id="email" name="email" placeholder="Email Address" required />
-  			<textarea id="message" name="message" placeholder="How can we help with your taxes?" required></textarea>
-  
-  			<button type="submit" id="submitBtn">Send Message</button>
-  
-  			<!-- Status Message Container -->
-  			<div id="formStatus" class="form-status"></div>
-   		    </form>
-
-                    <script>
-                        document.getElementById('contactForm').addEventListener('submit', async (e) => {
-                            e.preventDefault();
-
-                            const payload = {
-                                name: document.getElementById('name').value,
-                                email: document.getElementById('email').value,
-                                message: document.getElementById('message').value
-                            };
-
-                            try {
-                                // Points to your Pi API endpoint via Cloudflare Tunnel
-                                const response = await fetch('https://api.5startaxservices.vip/api/contact', {
-                                    method: 'POST',
-                                    headers: { 'Content-Type': 'application/json' },
-                                    body: JSON.stringify(payload)
-                                });
-
-                                if (response.ok) {
-                                    alert('Message sent successfully!');
-                                    e.target.reset();
-                                } else {
-                                    alert('Failed to send message.');
-                                }
-                            } catch (err) {
-                                console.error('Error submitting form:', err);
-                                alert('Unable to reach server. Please try again.');
-                            }
-                        });
-                    </script>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Full Name" data-i18n-placeholder="contact.namePlaceholder" required />
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email Address" data-i18n-placeholder="contact.emailPlaceholder" required />
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" placeholder="How can we help with your tax or payroll needs?" data-i18n-placeholder="contact.messagePlaceholder" required></textarea>
+                        </div>
+                        <button type="submit" id="submitBtn" class="button form-submit-btn" data-i18n="contact.submitBtn">Send Message</button>
+                        
+                        <!-- Status Message Container -->
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
                 </div>
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 5 Star Income Tax Services. All rights reserved.</p>
+        <div class="footer-container">
+            <p data-i18n="footer.rights">&copy; 2026 5 Star Income Tax Services. All rights reserved. Family-Owned & Operated in Modesto, CA.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
